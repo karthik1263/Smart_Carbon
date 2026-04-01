@@ -1,0 +1,58 @@
+======================================================================
+  AI-POWERED CARBON FOOTPRINT PREDICTION SYSTEM
+======================================================================
+
+Initializing system...
+Loading Carbon Footprint Prediction System...
+Loaded preprocessor from C:\Users\anjana\Downloads\carbon\models\saved\preprocessor.joblib
+Loaded Random Forest model from C:\Users\anjana\Downloads\carbon\models\saved\random_forest_model.joblib
+Loaded XGBoost model from C:\Users\anjana\Downloads\carbon\models\saved\xgboost_model.joblib
+Loaded LSTM model from C:\Users\anjana\Downloads\carbon\models\saved\lstm_model.keras
+Loaded GRU model from C:\Users\anjana\Downloads\carbon\models\saved\gru_model.keras
+
+Loaded ensemble model from C:\Users\anjana\Downloads\carbon\models\saved
+Loaded SHAP analysis from C:\Users\anjana\Downloads\carbon\outputs\shap_analysis.joblib
+Creating tree SHAP explainer...
+Explainer created successfully.
+Gemini API initialized successfully.
+System loaded successfully!
+
+----------------------------------------------------------------------
+LOGISTICS SCENARIO:
+----------------------------------------------------------------------
+  Vehicle Type: Truck_Diesel
+  Industry: E-Commerce
+  Distance: 350 km
+  Load Weight: 8000 kg
+  Fuel Consumption: 120 liters
+  Renewable Energy: 25%
+
+Making prediction...
+Warning: Could not generate recommendations: boolean index did not match indexed array along axis 0; size of axis is 500 but size of corresponding boolean axis is 1
+
+======================================================================
+PREDICTION RESULTS
+======================================================================
+
+Carbon Emissions: 502.18 kg CO2
+                  (0.5022 tons CO2)
+
+----------------------------------------------------------------------
+QUICK OPTIMIZATION TIPS:
+----------------------------------------------------------------------
+  1. 💡 Consider transitioning to electric vehicles for this route type
+  2. 🌱 Current renewable energy is 25%. Aim for 50%+ to significantly reduce emissions
+
+----------------------------------------------------------------------
+TOP EMISSION DRIVERS:
+----------------------------------------------------------------------
+  - vehicle_type_encoded: 0.0001 (value: -0.16)
+  - renewable_energy_percent: 0.0000 (value: -0.23)
+  - route_efficiency_score: 0.0000 (value: 0.21)
+  - industry_sector_encoded: 0.0000 (value: -1.12)
+  - month: 0.0000 (value: -0.16)
+
+======================================================================
+Demo completed successfully!
+======================================================================
+
